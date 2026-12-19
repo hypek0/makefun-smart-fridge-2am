@@ -1,6 +1,6 @@
 import os
 
-LINE = "Family update, 2:07 a.m.: Bimo's 4th visit — he ate Rani's labelled pudding and blamed the cat, so I dimmed my light to keep his shame private."
+LINE = "Family, 2 AM, fourth opening: Bimo ate Rani's labelled pudding and blamed the cat, asleep beside me all night — photo attached; I never blink, Bimo."
 
 
 def main():

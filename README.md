@@ -4,7 +4,7 @@
 
 # What Your Smart Fridge Judges You For at 2 a.m.
 
-At 2:07 a.m. the smart fridge files its family update: Bimo's fourth visit, Rani's labelled pudding gone, and the cat taking the blame.
+When Bimo swings the door open for the fourth time at two in the morning, the fridge pings the whole household with a snapshot proving he finished Rani's named pudding, then pointed at the cat asleep nearby — a witness that does not look away.
 
 The twist is mercy: the same fridge that reports him dims its own light, so his shame stays between the two of them.
 
